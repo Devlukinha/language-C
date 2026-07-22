@@ -15,6 +15,7 @@ int main() {
 
         for (coluna = 0; coluna < 3; coluna++) {
             printf("Digite um valor[%d][%d]: ", linha, coluna);
+            scanf("%d", &matriz[linha][coluna]);
         }
     }
 
@@ -22,8 +23,10 @@ int main() {
     for (linha = 0; linha < 3; linha++) {
 
         for (coluna = 0; coluna < 3; coluna++) {
-            printf(matriz[linha][coluna]);
+            printf("%d", matriz[linha][coluna]);
+            printf(" ");
         }
+        printf("\n");
     }
 
     system("pause");
